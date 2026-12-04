@@ -46,7 +46,7 @@ Exercise the actual application (browser automation, desktop UI harness, or real
 
 ## 3. Visual and Screenshot Audit
 
-Inspect real rendered screenshots (never assume CSS or native layout looks right from code alone) in **both light and dark themes**, at desktop width and a narrower window width:
+Inspect real rendered screenshots (never assume CSS or native layout looks right from code alone) in **both light and dark themes**, at desktop width and a narrower window width. Take each screenshot after entrance animations have ended: an overlay caught mid-fade looks translucent and reads as a token bug.
 
 - **Modal status line:**
   - Verify `NORMAL`, `INSERT`, `VISUAL`, `LEADER`, `LOCAL` (with context chip), and pending prefix/count states read cleanly at a glance.

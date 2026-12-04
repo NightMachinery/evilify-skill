@@ -37,6 +37,7 @@ The innermost owner handles one Escape and consumes the press. A credential fiel
 
 - **Freeze active maps at stroke 1:** determine the ordered stack of active named maps when the first stroke of a sequence arrives. A background update or focus shift mid-chord must not silently rebind the meaning of stroke 2.
 - **Cancel on context change:** switching windows, tabs, accounts, modal dialogs, or panes cancels any pending prefix, count, or hint session.
+- **Going somewhere keeps the mode:** a change of pane, tab, workspace or page never changes the mode, whether by key, picker or mouse. Hosts focus a text box on their own after such a change, sometimes seconds later: when the user was in Normal, leave that box again and keep it selected for `i`. Insert starts only by intent: a click in a text box, `i`, or a command made for typing.
 - **Step back with `DEL` (Backspace):** inside a multi-stroke sequence (`SPC b`), pressing `DEL` pops the last stroke back to `SPC` (and updates the status line and which-key immediately). Pressing `DEL` on a single-stroke prefix cancels cleanly.
 - **Never fall through on unknown endings:** if the user types `SPC b q` and no binding exists for `q` under `SPC b`, cancel the sequence and show `SPC b q is undefined` on the status line. Never pass `q` through to Normal mode where it might close the window.
 - **Explain unavailable commands:** if a bound chord resolves to a command whose `when` predicate is false, show its `need` message on the status line (for example `Needs an open task`) instead of doing nothing silently.

@@ -20,6 +20,7 @@ Read the focused references before designing or implementing:
 Before binding a single key, map the application as it actually works:
 
 - List its panes, views, text inputs, modal dialogs, platform shortcuts, and every action users currently reach by mouse.
+- List the host's own shortcuts on plain keys and its multi-key sequences. Each plain key the modal layer takes in Normal mode (`SPC`, `?`, `ESC`, `RET`, letters) displaces one: give the displaced action a command and a key, and when it sits on `ESC` and cannot be taken back (stopping a job, discarding a draft), ask the user whether Escape keeps it before building.
 - Inspect its theme tokens (surfaces, borders, primary and muted text, accent color) in both light and dark modes.
 - Read any user keymap references within authorized scope and preserve exact keys the user requested.
 

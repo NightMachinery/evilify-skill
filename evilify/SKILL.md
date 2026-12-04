@@ -39,7 +39,7 @@ Follow [references/key-architecture.md](references/key-architecture.md) in full.
 - **Physical keys and IME safety:** dispatch Normal, prefix, and hint keys by physical key position so non-Latin layouts work seamlessly, and read physical keys for macOS `M-` (Option) chords. Leave Insert typing, IME composition, and established platform shortcuts intact.
 - **Prefix ergonomics:** freeze active maps on the first stroke, cancel pending sequences on focus or mode change, let `DEL` back up one stroke inside a prefix, never fall through on unknown endings, and report `need` when an unavailable command is invoked.
 - **One list-motion handler:** every list, picker and palette takes its motions (`j`/`k`, half and full page, first/last, held repeat) from one shared handler, so a new motion works everywhere and a new list inherits them. A list that already uses a chord (drag-reorder) keeps it and shows that in help.
-- **Coverage and developer rule:** mark intentionally unbound commands under `:keyless` and row/dialog buttons with an explicit opt-out. Write into the app's developer docs (and link from its `AGENTS.md`) that every new page, panel, or action gets a command in the same change.
+- **Coverage and developer rule:** mark intentionally unbound commands under `:keyless` and row/dialog buttons with an explicit opt-out. Where the host's buttons cannot be tagged (a fork that must stay mergeable), cover its action registries instead. Write into the app's developer docs (and link from its `AGENTS.md`) that every new page, panel, or action gets a command in the same change.
 
 ## 4. Build every user-visible surface with visual polish
 

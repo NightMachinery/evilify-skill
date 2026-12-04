@@ -18,7 +18,7 @@ Run these in fast unit tests (headless, no manual clicking required):
   - Prefix labels never create phantom prefixes and fail validation on leaf commands or empty prefixes.
 - **Command and button coverage tests:**
   - Fails on any registered command that has no binding and is not listed under `:keyless`.
-  - Fails on any interactive button missing both a command wiring (`data-cmd` or framework equivalent) and an explicit opt-out (`data-keys="none"`).
+  - Fails on any interactive button missing both a command wiring (`data-cmd` or framework equivalent) and an explicit opt-out (`data-keys="none"`). Where buttons cannot be tagged, fails instead on any entry of the host's action registries that has neither a command nor a written reason (see "Hosts whose buttons you cannot tag" in [key-architecture.md](key-architecture.md)).
   - Remap a command and verify its button, accessible shortcut, help and dispatcher agree. Check focused activation on keyless buttons and reject unknown IDs.
 - **`M-x` ranking and matching tests:**
   - Empty query orders top-N recent commands first, then frequency, then shorter labels, then alphabetical.

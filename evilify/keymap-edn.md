@@ -33,9 +33,13 @@ Terms used below:
     `:purple/open-archived-chats`): bind it;
   - `nil`: remove that exact entry (see Overlay).
 - Read it with a non-evaluating reader: no tagged literals, no reader
-  evaluation. Prefer a maintained EDN library (edn-data in JavaScript,
-  `clojure.edn` on the JVM) over a hand-written reader; escapes, discards,
-  duplicate keys and trailing forms all need real tests.
+  evaluation. Prefer a maintained EDN library (`clojure.edn` on the JVM) over
+  a hand-written reader; escapes, discards, duplicate keys and trailing forms
+  all need real tests. In JavaScript, copy the two files of
+  [evilify-edn](https://github.com/NightMachinery/evilify-edn): edn-data
+  vendored unmodified, plus the line numbers it does not report and the
+  strictness it lacks (it accepts a stray `}` and turns `#inst` into a Date).
+  Plain scripts, so it needs no build step.
 - Reject a key that appears twice in one binding map, whether the two strings
   are identical (raw duplicate) or only equal after normalizing (`"C-x"` and
   `"Ctrl+x"`, a normalized duplicate).

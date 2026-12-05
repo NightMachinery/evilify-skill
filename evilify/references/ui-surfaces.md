@@ -145,7 +145,7 @@ Never collapse all help into one giant scrolling dump. Separate **learning** (`?
   - Example card groups: *Navigate*, *Active Item*, *Leader (`SPC`)*, *Localleader (`,`)*, *Copy & Go*, *Panes & Folds*, *Selection, Hints & Typing*.
   - Each card has a subtle surface contrast (`1px solid var(--ev-border)`, `10px` radius, `12px 14px` padding), an uppercase/semibold accent heading with a faint bottom hairline, and **5 to 9 rows**.
   - **Row layout:** fixed two-column grid (`grid-template-columns: 104px 1fr`, `gap: 10px`, `padding: 3.5px 0`). Keycaps align cleanly on the left; concise descriptions align on a crisp rail on the right.
-  - **Live key resolution:** cheatsheet rows reference command IDs (and the dynamic localleader token), never hardcoded strings. User remaps appear automatically; unbound commands drop cleanly from the card.
+  - **Live key resolution:** cheatsheet rows reference command IDs (and the dynamic localleader token), never hardcoded strings. User remaps appear automatically; unbound commands drop cleanly from the card. Show context keys under the first localleader only (`, i`, not also `SPC m i`), so rows do not wrap; `SPC h b` lists the alias.
 - **Footer:**
   - Hairline top border, single calm muted line: explains `ESC` step-by-step backing out, names the user's `keys.edn` path (`~/.config/<app>/keys.edn`), and indicates whether the user file is active or in fallback due to an error.
 

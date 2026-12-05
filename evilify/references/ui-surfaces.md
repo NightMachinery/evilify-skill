@@ -252,6 +252,7 @@ Implement Doom's `counsel-M-x` / `amx` + `orderless` ergonomics:
 ### Visible shortcuts and disabled explanations
 
 - Put the effective key beside each button label, including Back and Cancel. Give icon buttons a visible keycap and an accessible name. A focus-only Return cue appears when the button owns focus.
+- Check these keycaps visually on every button style, in both themes and at narrow widths, and polish what looks off.
 - **Single-source disabled state:** derive `disabled` and its accessible explanation together; make the reason available to keyboard users, and scope hover highlights to `:hover:not(:disabled)`.
 
 ### User keymap validation banner

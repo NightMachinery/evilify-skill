@@ -43,6 +43,7 @@ Exercise the actual application (browser automation, desktop UI harness, or real
 - **Hints safety:** Avy hints skip scrolled-out or overlay-occluded targets, narrow cleanly as prefix letters are typed, and cancel cleanly if the target mutates or disappears before activation.
 - **Filtering:** filter to zero, clear while a request is pending, and activate the highlighted result after a reorder. Verify its identity, focus and visible position. Test a synonym, a name in both keyboard layouts, and literal-only notes.
 - **Mode-off fallback:** when modal operation is toggled off (in apps with a toggle), native application shortcuts and typing behave identically to stock, apart from the `:global` map (`M-x`).
+- **Normal-mode paste:** a paste with no text box focused lands in the composer at its kept caret, and the mode stays Normal.
 
 ## 3. Visual and Screenshot Audit
 

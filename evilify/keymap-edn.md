@@ -110,6 +110,15 @@ the app documents their order, most specific first. Then:
 - Native shortcuts, text input and IME composition keep working.
 - A focus or mode change cancels a pending prefix.
 
+## The global map
+
+`:global` holds the chords that work in every mode, as Doom's `(map! :g ...)`
+does: Normal, Insert, Visual, an open dialog, and a surface that otherwise
+keeps every key (a terminal, an embedded editor or web page). It ranks below
+every other map, so a mode, pane or context map can shadow one of its chords.
+Since it is active while typing, its chords follow the Insert rule: the first
+stroke needs Ctrl, Alt or Super. `M-x` belongs here.
+
 ## Reserved keys and required bindings
 
 Each app documents the chords a user file may not take or remove, and the

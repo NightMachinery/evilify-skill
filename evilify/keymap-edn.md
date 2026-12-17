@@ -117,7 +117,8 @@ does: Normal, Insert, Visual, an open dialog, and a surface that otherwise
 keeps every key (a terminal, an embedded editor or web page). It ranks below
 every other map, so a mode, pane or context map can shadow one of its chords.
 Since it is active while typing, its chords follow the Insert rule: the first
-stroke needs Ctrl, Alt or Super. `M-x` belongs here.
+stroke needs Ctrl, Alt or Super. `M-x` belongs here. In an app that can turn
+modal operation off, `:global` is the one map that stays active then.
 
 ## Reserved keys and required bindings
 

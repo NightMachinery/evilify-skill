@@ -42,7 +42,7 @@ Exercise the actual application (browser automation, desktop UI harness, or real
 - **Chord vs palette vs mouse parity:** invoking a command via shortcut, via `M-x` / `SPC SPC`, and via mouse button calls the exact same handler with identical applicability checks, confirmations, and undo behavior.
 - **Hints safety:** Avy hints skip scrolled-out or overlay-occluded targets, narrow cleanly as prefix letters are typed, and cancel cleanly if the target mutates or disappears before activation.
 - **Filtering:** filter to zero, clear while a request is pending, and activate the highlighted result after a reorder. Verify its identity, focus and visible position. Test a synonym, a name in both keyboard layouts, and literal-only notes.
-- **Mode-off fallback:** when modal operation is toggled off (in apps with a toggle), native application shortcuts and typing behave identically to stock.
+- **Mode-off fallback:** when modal operation is toggled off (in apps with a toggle), native application shortcuts and typing behave identically to stock, apart from the `:global` map (`M-x`).
 
 ## 3. Visual and Screenshot Audit
 

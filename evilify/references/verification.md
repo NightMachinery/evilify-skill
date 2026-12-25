@@ -44,6 +44,7 @@ Exercise the actual application (browser automation, desktop UI harness, or real
 - **Filtering:** filter to zero, clear while a request is pending, and activate the highlighted result after a reorder. Verify its identity, focus and visible position. Test a synonym, a name in both keyboard layouts, and literal-only notes.
 - **Mode-off fallback:** when modal operation is toggled off (in apps with a toggle), native application shortcuts and typing behave identically to stock, apart from the `:global` map (`M-x`).
 - **Normal-mode paste:** a paste with no text box focused lands in the composer at its kept caret, and the mode stays Normal.
+- **Kept caret:** with the caret mid-text, press `ESC` and run an inserting command by its key, from `M-x` and through its picker: the text goes in at the caret each time. Repeat after enough tab or view switches to unload the box, after a restart, and with a hidden tab's box earlier in the tree than the visible one.
 
 ## 3. Visual and Screenshot Audit
 
